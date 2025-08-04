@@ -1,0 +1,13 @@
+*.bag
+*.zip
+*.log
+*.mp4
+*.avi
+*.o
+*.so
+*.pyc
+build/
+devel/
+PX4-Autopilot/build/
+**/__pycache__/
+

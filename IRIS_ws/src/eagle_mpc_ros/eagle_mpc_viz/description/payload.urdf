@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<robot name="payload">
+  <link name="sphere">
+    <visual>
+      <geometry>
+        <sphere radius="0.025"/>
+      </geometry>
+      <material name="yellow">
+            <color rgba="0.8902 0.8627 0.0980 1"/>
+      </material>
+    </visual>
+  </link>
+</robot>
